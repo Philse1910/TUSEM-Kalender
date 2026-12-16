@@ -21,15 +21,14 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:dbb9d1f63f8146d48d4c0c72@tusem-kalender.local
-DTSTAMP:20261022T115128Z
-DTSTART;TZID=Europe/Berlin:20261128T103000
-DTEND;TZID=Europe/Berlin:20261128T123000
+UID:619d8bd52c0b98323c984d6c@tusem-kalender.local
+DTSTAMP:20261216T083242Z
+DTSTART;TZID=Europe/Berlin:20261219T100000
+DTEND;TZID=Europe/Berlin:20261219T120000
 SUMMARY:⚽ Kinderfestival bei TUSEM Essen II
-DESCRIPTION:Wettbewerb: Meisterschaften\nOrt: Heimspiel-Fallback des TUSEM 
- Essen.\nQuelle: https://www.fussball.de/mannschaft/tusem-essen-ii-tusem-es
- sen-1926-niederrhein/-/saison/2627/team-id/011MIE41AK000000VTVG0001VTR8C1K
- 7
+DESCRIPTION:Wettbewerb: Kreisfreundschaftsspiele\nQuelle: https://www.fussb
+ all.de/mannschaft/tusem-essen-ii-tusem-essen-1926-niederrhein/-/saison/262
+ 7/team-id/011MIE41AK000000VTVG0001VTR8C1K7
 URL:https://www.fussball.de/mannschaft/tusem-essen-ii-tusem-essen-1926-nied
  errhein/-/saison/2627/team-id/011MIE41AK000000VTVG0001VTR8C1K7
 LOCATION:Fibelweg 7\, 45149 Essen
