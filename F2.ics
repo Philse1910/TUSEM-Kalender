@@ -33,4 +33,18 @@ URL:https://www.fussball.de/mannschaft/tusem-essen-ii-tusem-essen-1926-nied
  errhein/-/saison/2627/team-id/011MIE41AK000000VTVG0001VTR8C1K7
 LOCATION:Fibelweg 7\, 45149 Essen
 END:VEVENT
+BEGIN:VEVENT
+UID:a316c2878ec4e0acfb0d057a@tusem-kalender.local
+DTSTAMP:20261217T220404Z
+DTSTART;TZID=Europe/Berlin:20270116T100000
+DTEND;TZID=Europe/Berlin:20270116T120000
+SUMMARY:⚽ SV Burgaltendorf II – TUSEM Essen II
+DESCRIPTION:Wettbewerb: Kreisfreundschaftsspiele\nQuelle: https://www.fussb
+ all.de/mannschaft/tusem-essen-ii-tusem-essen-1926-niederrhein/-/saison/262
+ 7/team-id/011MIE41AK000000VTVG0001VTR8C1K7
+URL:https://www.fussball.de/mannschaft/tusem-essen-ii-tusem-essen-1926-nied
+ errhein/-/saison/2627/team-id/011MIE41AK000000VTVG0001VTR8C1K7
+LOCATION:Kunstrasenplatz\, An der Windmühle\, An der Windmühle 24\, 45289
+  Essen
+END:VEVENT
 END:VCALENDAR
