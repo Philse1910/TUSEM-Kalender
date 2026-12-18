@@ -34,6 +34,19 @@ URL:https://www.fussball.de/mannschaft/tusem-essen-ii-tusem-essen-1926-nied
 LOCATION:Fibelweg 7\, 45149 Essen
 END:VEVENT
 BEGIN:VEVENT
+UID:dba27aa3db1039b1c3613086@tusem-kalender.local
+DTSTAMP:20261218T215810Z
+DTSTART;TZID=Europe/Berlin:20270109T103000
+DTEND;TZID=Europe/Berlin:20270109T123000
+SUMMARY:⚽ Kinderfestival bei TUSEM Essen II
+DESCRIPTION:Wettbewerb: Kreisfreundschaftsspiele\nQuelle: https://www.fussb
+ all.de/mannschaft/tusem-essen-ii-tusem-essen-1926-niederrhein/-/saison/262
+ 7/team-id/011MIE41AK000000VTVG0001VTR8C1K7
+URL:https://www.fussball.de/mannschaft/tusem-essen-ii-tusem-essen-1926-nied
+ errhein/-/saison/2627/team-id/011MIE41AK000000VTVG0001VTR8C1K7
+LOCATION:Fibelweg 7\, 45149 Essen
+END:VEVENT
+BEGIN:VEVENT
 UID:a316c2878ec4e0acfb0d057a@tusem-kalender.local
 DTSTAMP:20261217T220404Z
 DTSTART;TZID=Europe/Berlin:20270116T100000
@@ -46,5 +59,18 @@ URL:https://www.fussball.de/mannschaft/tusem-essen-ii-tusem-essen-1926-nied
  errhein/-/saison/2627/team-id/011MIE41AK000000VTVG0001VTR8C1K7
 LOCATION:Kunstrasenplatz\, An der Windmühle\, An der Windmühle 24\, 45289
   Essen
+END:VEVENT
+BEGIN:VEVENT
+UID:89246b90bd67a6b229bd29af@tusem-kalender.local
+DTSTAMP:20261218T215810Z
+DTSTART;TZID=Europe/Berlin:20270123T103000
+DTEND;TZID=Europe/Berlin:20270123T123000
+SUMMARY:⚽ Kinderfestival bei TUSEM Essen II
+DESCRIPTION:Wettbewerb: Kreisfreundschaftsspiele\nQuelle: https://www.fussb
+ all.de/mannschaft/tusem-essen-ii-tusem-essen-1926-niederrhein/-/saison/262
+ 7/team-id/011MIE41AK000000VTVG0001VTR8C1K7
+URL:https://www.fussball.de/mannschaft/tusem-essen-ii-tusem-essen-1926-nied
+ errhein/-/saison/2627/team-id/011MIE41AK000000VTVG0001VTR8C1K7
+LOCATION:Fibelweg 7\, 45149 Essen
 END:VEVENT
 END:VCALENDAR
