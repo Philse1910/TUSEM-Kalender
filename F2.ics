@@ -60,4 +60,18 @@ URL:https://www.fussball.de/mannschaft/tusem-essen-ii-tusem-essen-1926-nied
  errhein/-/saison/2627/team-id/011MIE41AK000000VTVG0001VTR8C1K7
 LOCATION:Fibelweg 7\, 45149 Essen
 END:VEVENT
+BEGIN:VEVENT
+UID:97abe988fc2f37bd7bf2de54@tusem-kalender.local
+DTSTAMP:20261222T135853Z
+DTSTART;TZID=Europe/Berlin:20270130T123000
+DTEND;TZID=Europe/Berlin:20270130T143000
+SUMMARY:⚽ SuS Haarzopf II – TUSEM Essen II
+DESCRIPTION:Wettbewerb: Kreisfreundschaftsspiele\nQuelle: https://www.fussb
+ all.de/mannschaft/tusem-essen-ii-tusem-essen-1926-niederrhein/-/saison/262
+ 7/team-id/011MIE41AK000000VTVG0001VTR8C1K7
+URL:https://www.fussball.de/mannschaft/tusem-essen-ii-tusem-essen-1926-nied
+ errhein/-/saison/2627/team-id/011MIE41AK000000VTVG0001VTR8C1K7
+LOCATION:Kunstrasenplatz\, Föhrenweg Kunstrasen\, Föhrenweg 2\, 45149 Ess
+ en
+END:VEVENT
 END:VCALENDAR
